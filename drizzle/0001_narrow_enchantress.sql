@@ -1,0 +1,1 @@
+ALTER TABLE `submissions` ADD `owner_id` text;

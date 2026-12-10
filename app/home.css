@@ -1,0 +1,471 @@
+.home {
+  --ink: #112d33;
+  --blue: #1d54a6;
+  --blue-hover: #164286;
+  --muted: #465962;
+  --line: #dce3e0;
+  --paper: #f7f8f4;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+.home-wrap {
+  width: min(1160px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.home-header {
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+
+.home-nav {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.home-nav .skip-link {
+  left: max(20px, calc((100% - 1160px) / 2));
+  z-index: 20;
+}
+
+.home-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  font-family: var(--font-heading);
+  font-size: 18px;
+  white-space: nowrap;
+}
+
+.home-brand img {
+  object-fit: contain;
+}
+
+.home-nav nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 3vw, 34px);
+  font-size: 14px;
+}
+
+.home-nav nav a,
+.home-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  font-weight: 700;
+}
+
+.home-nav nav a:hover,
+.home-text-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.home-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  background: var(--blue);
+  color: #fff;
+  padding: 0 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.home-button:hover {
+  background: var(--blue-hover);
+}
+
+.hero-grid {
+  min-height: calc(100svh - 77px);
+  display: grid;
+  align-items: center;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 24px;
+  padding-block: 52px;
+}
+
+.hero-text {
+  grid-column: 1 / span 6;
+}
+
+.home-school {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: var(--blue);
+  font-weight: 750;
+  font-size: 14px;
+}
+
+.home h1 {
+  max-width: 14ch;
+  margin: 16px 0 20px;
+  font-size: clamp(2.15rem, 5.2vw, 4.65rem);
+  font-weight: 700;
+  letter-spacing: -0.05em;
+  line-height: 1.04;
+}
+
+.hero-summary {
+  max-width: 40ch;
+  color: var(--muted);
+  font-size: clamp(1rem, 1.4vw, 1.18rem);
+  line-height: 1.65;
+}
+
+.hero-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+  margin-top: 22px;
+}
+
+.home-text-link {
+  color: var(--blue);
+  font-size: 14px;
+}
+
+.home-help .home-text-link {
+  margin-top: 12px;
+}
+
+.home-hero[data-enter] .hero-grid {
+  animation: home-enter 320ms ease-out both;
+}
+
+@keyframes home-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.app-frame {
+  grid-column: 7 / -1;
+  background: #edf4ff;
+  border: 1px solid #bfd9f8;
+  padding: clamp(18px, 3vw, 30px);
+  border-radius: 12px;
+  min-width: 0;
+}
+
+.app-frame h2 {
+  margin-bottom: 14px;
+  font-size: clamp(1.25rem, 2.1vw, 1.65rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+.program-grid {
+  background: #fff;
+  border: 1px solid #d6e0ec;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.program-grid li + li {
+  border-top: 1px solid #dce5ed;
+}
+
+.program-card {
+  min-height: 88px;
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr) 20px;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+}
+
+.program-card:focus-visible {
+  outline-offset: -3px;
+}
+
+.home-program-icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  background: #e8f3ff;
+  color: var(--blue);
+}
+
+.home-program-copy {
+  min-width: 0;
+}
+
+.home-program-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+}
+
+.home-program-limit {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid #bfd9f8;
+  background: #e8f3ff;
+  color: #144d8f;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.program-card > svg:last-child {
+  color: var(--blue);
+}
+
+.program-card h3,
+.guide-list h3 {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.3;
+}
+
+.program-card p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+  margin-top: 4px;
+}
+
+.program-card:hover {
+  background: #f0f6ff;
+}
+
+.program-card:active {
+  background: #e6edf7;
+}
+
+.home-guide,
+.home-help {
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 12px;
+}
+
+.home-guide {
+  background: #eff3ed;
+}
+
+.guide-layout,
+.help-layout {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+  padding-block: clamp(48px, 7.5vw, 108px);
+}
+
+.guide-layout > :first-child,
+.help-layout > :first-child {
+  grid-column: 1 / span 6;
+}
+
+.guide-list,
+.faq-list {
+  grid-column: 7 / -1;
+}
+
+.guide-layout h2,
+.help-layout h2 {
+  font-size: clamp(1.85rem, 3.8vw, 3.35rem);
+  line-height: 1.06;
+  letter-spacing: -0.045em;
+  font-weight: 700;
+}
+
+.guide-layout p,
+.faq-list p {
+  max-width: 43ch;
+  color: var(--muted);
+  line-height: 1.65;
+  margin-top: 10px;
+}
+
+.guide-list li {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  gap: 12px;
+  border-top: 1px solid #cbd9d1;
+  padding-block: 16px;
+}
+
+.guide-list li > span {
+  font-size: 13px;
+  color: var(--blue);
+  font-weight: 800;
+  line-height: 22px;
+  font-variant-numeric: tabular-nums;
+}
+
+.guide-list li p {
+  margin-top: 4px;
+}
+
+.faq-list details {
+  border-top: 1px solid var(--line);
+}
+
+.faq-list details:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.faq-list summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  min-height: 52px;
+  padding-block: 12px;
+  font-weight: 750;
+}
+
+.faq-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-list summary svg {
+  flex: none;
+  color: var(--blue);
+}
+
+.faq-list details[open] summary svg {
+  transform: rotate(180deg);
+}
+
+.faq-list p {
+  padding-bottom: 16px;
+  margin-top: 0;
+}
+
+.home-footer {
+  margin: 0;
+  background: #102d32;
+  color: #e5ede8;
+  font-size: 14px;
+}
+
+.home-footer > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  align-items: baseline;
+  padding-block: 24px;
+}
+
+@media (max-width: 850px) {
+  .hero-grid,
+  .guide-layout,
+  .help-layout {
+    grid-template-columns: 1fr;
+  }
+  .hero-text,
+  .app-frame,
+  .guide-layout > :first-child,
+  .help-layout > :first-child,
+  .guide-list,
+  .faq-list {
+    grid-column: auto;
+  }
+  .home h1 {
+    max-width: 15ch;
+  }
+  .hero-grid {
+    align-content: center;
+    gap: 28px;
+    padding-block: 36px;
+  }
+}
+
+@media (max-width: 560px) {
+  .home-wrap {
+    width: calc(100% - 32px);
+  }
+  .home-nav {
+    min-height: 64px;
+    flex-wrap: wrap;
+    gap: 4px 10px;
+    padding-block: 8px 4px;
+  }
+  .home-brand {
+    gap: 8px;
+    font-size: 16px;
+  }
+  .home-brand img {
+    width: 30px;
+    height: 30px;
+  }
+  .home-button {
+    padding-inline: 12px;
+    font-size: 13px;
+  }
+  .home-nav nav {
+    width: 100%;
+    order: 3;
+    gap: 16px;
+    border-top: 1px solid var(--line);
+    padding-top: 2px;
+  }
+  .hero-grid {
+    min-height: auto;
+    padding-block: 28px 36px;
+  }
+  .hero-cta-row {
+    gap: 8px 14px;
+  }
+  .hero-primary-cta {
+    width: 100%;
+  }
+  .program-card {
+    min-height: 82px;
+    gap: 12px;
+    padding: 13px 14px;
+  }
+}
+
+@media (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .home-button,
+  .program-card,
+  .program-card > svg:last-child {
+    transition: transform 150ms ease, background-color 150ms ease, border-color 150ms ease;
+  }
+  .home-button:hover {
+    transform: translateY(-1px);
+  }
+  .home-button:active {
+    transform: translateY(1px);
+  }
+  .program-card:hover > svg:last-child {
+    transform: translate(2px, -2px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-hero[data-enter] .hero-grid {
+    animation: none;
+  }
+  .home-button:is(:hover, :active),
+  .program-card:hover > svg:last-child {
+    transform: none;
+  }
+}
