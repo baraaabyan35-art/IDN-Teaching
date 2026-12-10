@@ -66,3 +66,5 @@ google-oauth-client.json
 
 # OS metadata
 .DS_Store
+/.vercel/
+.vercel

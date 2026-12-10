@@ -1,0 +1,13 @@
+.env*
+.dev.vars*
+.git
+node_modules
+.next
+outputs
+.openai
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite*
+app/pengajuan/surat/docx/template-resmi*.docx
